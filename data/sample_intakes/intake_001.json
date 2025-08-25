@@ -1,0 +1,12 @@
+{
+  "presenting_problem": "Persistent low mood, difficulty concentrating at work, social withdrawal for approximately 3 weeks",
+  "mood_score": 4,
+  "phq9_score": 14,
+  "phq9_severity": "moderate",
+  "risk_level": "low",
+  "prior_mental_health_history": true,
+  "medications": ["sertraline 50mg (current)"],
+  "session_type": "follow-up",
+  "homework_last_session": "thought record worksheet",
+  "homework_completed": false
+}
